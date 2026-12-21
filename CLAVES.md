@@ -26,7 +26,7 @@ PEXELS_API_KEY=
 ## 3. Conecta Pexels
 
 1. Abre la [página oficial de la API de Pexels](https://www.pexels.com/api/) e inicia sesión con la cuenta del proyecto.
-2. **Si ya tienes clave**, abre tu panel de la API desde esa página. Busca tu API key y cópiala. Si no la encuentras, comprueba la cuenta e ingresa desde el enlace de [ayuda oficial de Pexels](https://help.pexels.com/hc/en-us/articles/900004904026-How-do-I-get-an-API-key).
+2. **Si ya tienes clave**, abre el [panel de claves de tu cuenta](https://www.pexels.com/api/key/) con tu sesión iniciada. Busca tu API key y cópiala. Si no la encuentras, comprueba la cuenta e ingresa desde el enlace de [ayuda oficial de Pexels](https://help.pexels.com/hc/en-us/articles/900004904026-How-do-I-get-an-API-key).
 3. **Si es tu primera vez**, revisa el aviso de la página. Pexels ha pausado la emisión de claves nuevas. Mientras siga vigente, deja vacío `PEXELS_API_KEY=` y continúa con Pixabay. Si se reanuda la emisión, usa el enlace de solicitud de la ayuda oficial y completa el formulario que muestre el servicio.
 4. Si obtuviste clave, pégala después de `PEXELS_API_KEY=`. Guarda y cierra el archivo y las pestañas de claves. Copia un texto sin datos privados para reemplazar la última clave en el portapapeles; si usas historial de portapapeles, elimina también la entrada.
 
