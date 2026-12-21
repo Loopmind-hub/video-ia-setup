@@ -1,8 +1,18 @@
 # Instrucciones para el agente de escritorio
 
+## Actualización para las partes 8 y 9
+
+Si el alumno solo pide añadir destilar-estilo, descarga la rama main completa en una carpeta aparte. Desde esa copia ejecuta `python3 setup.py --root "RUTA_ABSOLUTA_DEL_PROYECTO_EXISTENTE" --solo-estilo` o usa `py -3` en Windows. Usa la raíz de Videos-IA abierta en la aplicación. Si es ambigua, pregunta cuál es. Comprueba la skill como se indica abajo y termina aquí. Omite la instalación general.
+
+## Comprobación de destilar-estilo
+
+En ambos modos compara todos los archivos de `skills/destilar-estilo/` con sus copias dentro del proyecto en `.agents/skills/destilar-estilo/` y `.claude/skills/destilar-estilo/`, incluidos los subdirectorios. El instalador repone archivos faltantes y se detiene si encuentra versiones diferentes. En ese caso muestra las diferencias y conserva los cambios del alumno. Si la aplicación no descubre la skill, lee y sigue `.agents/skills/destilar-estilo/SKILL.md` cuando te pidan copiar un estilo.
+
+## Instalación general
+
 1. Detecta macOS o Windows. Revisa las capacidades disponibles de esta aplicación. Descarga este repositorio oficial en una carpeta de herramientas separada del material audiovisual. Si Git no está disponible, usa el ZIP de la rama main.
 2. En el chat, pregunta una sola vez por la ubicación de Videos-IA y si se aceptan las ubicaciones sugeridas para referencias, bruto y resultados. Los valores predeterminados son biblioteca/referencias, proyectos/primer-video/bruto y proyectos/primer-video/final dentro de Videos-IA. Admite tres ubicaciones personalizadas independientes. Confirma que los discos externos indicados estén montados.
-3. Ejecuta setup.py con Python 3.9+ desde la copia descargada. Pasa --root con la ruta absoluta elegida y las opciones --referencias, --bruto y --resultados si corresponde. Pasa cada ruta como un argumento completo. Detecta python3 en macOS o py -3 en Windows. Si falta Python, instálalo desde python.org o el gestor de paquetes del sistema. Lee las rutas impresas y comprueba que existan. Si ya había instrucciones, conserva su contenido, compara sus rutas con las elegidas y acuerda cualquier cambio con el alumno. Verifica que .gitignore excluya .env antes de añadir claves. En Antigravity, lee AGENTS.md explícitamente.
+3. Ejecuta setup.py con Python 3.9+ desde la copia descargada. Pasa --root con la ruta absoluta elegida y las opciones --referencias, --bruto y --resultados si corresponde. Pasa cada ruta como un argumento completo. Detecta python3 en macOS o py -3 en Windows. Si falta Python, instálalo desde python.org o el gestor de paquetes del sistema. Comprueba destilar-estilo como se indica arriba. Lee las rutas impresas y comprueba que existan. Si ya había instrucciones, conserva su contenido, compara sus rutas con las elegidas y acuerda cualquier cambio con el alumno. Verifica que .gitignore excluya .env antes de añadir claves. En Antigravity, lee AGENTS.md explícitamente.
 4. Comprueba las herramientas por versión y ejecuta tú sus instalaciones. En macOS usa Homebrew si está disponible; en Windows, winget si está disponible. Comprueba el identificador y el editor del paquete antes de instalar. Abre el instalador oficial cuando sea necesario. Reserva las aprobaciones del sistema para el alumno.
    - **FFmpeg y FFprobe.** Usa el paquete ffmpeg en Homebrew o Gyan.FFmpeg en winget. Comprueba ambos ejecutables.
    - **Whisper local.** En un entorno Python dedicado instala openai-whisper de OpenAI. Usa un Python compatible con sus dependencias. Descarga el modelo multilingüe small y prueba una frase en español con marcas de tiempo por palabra. El alumno puede prestar una grabación o puedes generar una frase de prueba con la voz del sistema.

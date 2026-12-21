@@ -8,6 +8,16 @@ Puedes aceptar las ubicaciones sugeridas o elegir otras, incluso en un disco ext
 
 **Para el agente:** sigue [SETUP.md](SETUP.md).
 
+## Partes 8 y 9 · Copia un estilo y guarda tu preset
+
+La instalación incluye **destilar-estilo**. Dale un video de referencia y pídele que analice cómo está editado. Te preguntará qué nombre quieres darle al preset para usarlo en otras tomas.
+
+Si ya preparaste tu proyecto con una versión anterior, ábrelo en la aplicación y pega este mensaje.
+
+> Descarga la versión actual de https://github.com/Loopmind-hub/video-ia-setup en una carpeta aparte. Sigue la actualización de SETUP.md con --solo-estilo en el proyecto abierto. Conserva mis archivos, claves y herramientas. Comprueba las dos copias de destilar-estilo y dime dónde quedaron.
+
+Si tu aplicación no detecta la skill, escribe «Lee y sigue .agents/skills/destilar-estilo/SKILL.md en este proyecto».
+
 ## Conecta tus bancos de video
 
 Sigue [la guía de Pixabay y Pexels](CLAVES.md) para encontrar cada clave, guardarla de forma privada y probar una búsqueda real desde el chat.
