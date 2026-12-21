@@ -1,0 +1,4 @@
+interface:
+  display_name: "Destilar estilo"
+  short_description: "Analiza referencias y crea un preset de edición"
+  default_prompt: "Usa $destilar-estilo para estudiar mis videos y guardar mi estilo."
