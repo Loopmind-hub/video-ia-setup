@@ -7,3 +7,7 @@ Abre la aplicación de **Codex** en tu computadora y crea una conversación en u
 Puedes aceptar las ubicaciones sugeridas o elegir otras, incluso en un disco externo. La aplicación puede pedirte acceso a una carpeta, permiso para instalar software o que abras un servicio con tu cuenta. Cuando termine, abre la carpeta del proyecto que te indique el agente.
 
 **Para el agente:** sigue [SETUP.md](SETUP.md).
+
+## Conecta tus bancos de video
+
+Sigue [la guía de Pixabay y Pexels](CLAVES.md) para encontrar cada clave, guardarla de forma privada y probar una búsqueda real desde el chat.
