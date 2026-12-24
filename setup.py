@@ -66,6 +66,8 @@ Estas son las ubicaciones elegidas para el primer video.
 Conserva los originales. Usa las referencias solo para analizar estilos. Guarda archivos intermedios en proyectos/primer-video/trabajo y animaciones en graficos. Para cada video nuevo crea su propio proyecto y confirma sus rutas. Busca primero los apoyos y sonidos en los índices de biblioteca. Registra los nuevos recursos con su procedencia. Antes de exportar muestra una prueba. Exporta en SDR y confirma nombres propios dudosos. Protege las claves locales de .env.
 
 Para copiar un estilo de edición y guardarlo como preset, usa destilar-estilo. Si la aplicación no detecta la skill, lee y sigue .agents/skills/destilar-estilo/SKILL.md desde la raíz del proyecto.
+
+Para abrir Video Studio ejecuta node ~/.claude/skills/editar-video/studio.mjs open y muestra la dirección que imprime. Para editar ahí, lee y sigue ~/.claude/skills/editar-video/SKILL.md.
 """
     files = {"AGENTS.md": rules, "CLAUDE.md": rules, ".env": "PIXABAY_API_KEY=\nPEXELS_API_KEY=\n",
              ".gitignore": ".env\n", "biblioteca/apoyos/indice.md": "# Índice de tomas de apoyo\n",

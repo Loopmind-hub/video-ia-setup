@@ -31,6 +31,8 @@ class SetupTest(unittest.TestCase):
         for name in ("CLAUDE.md", "AGENTS.md"):
             self.assertIn(".agents/skills/destilar-estilo/SKILL.md",
                           (self.root / name).read_text(encoding="utf-8"))
+            self.assertIn("~/.claude/skills/editar-video/studio.mjs open",
+                          (self.root / name).read_text(encoding="utf-8"))
 
     def test_only_skill(self):
         self.root.mkdir()

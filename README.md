@@ -18,6 +18,12 @@ Si ya preparaste tu proyecto con una versión anterior, ábrelo en la aplicació
 
 Si tu aplicación no detecta la skill, escribe «Lee y sigue .agents/skills/destilar-estilo/SKILL.md en este proyecto».
 
+## Parte 10 · Video Studio
+
+La instalación incluye **Video Studio**, el estudio de edición de la parte 10. Ocupa unos 3.5 GB. Para abrirlo, pega este mensaje. Si preparaste tu computadora con una versión anterior, este mismo mensaje lo instala.
+
+> Abre mi estudio, Video Studio. Si no está instalado, instálalo siguiendo la actualización para la parte 10 de https://github.com/Loopmind-hub/video-ia-setup. Conserva mis archivos y avísame cuando pueda verlo en el navegador.
+
 ## Conecta tus bancos de video
 
 Sigue [la guía de Pixabay y Pexels](CLAVES.md) para encontrar cada clave, guardarla de forma privada y probar una búsqueda real desde el chat.
